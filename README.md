@@ -7,7 +7,7 @@ Bir akıllı fabrikadaki sensör ağı için üç gerçek mühendislik problemi 
 farklı algoritma tasarım yaklaşımları doğruluk, süre, bellek, çözüm kalitesi ve ölçeklenebilirlik
 açısından karşılaştırılır.
 
-**Canlı demo:** _(Streamlit Community Cloud adresi yayına alındıktan sonra buraya eklenecek)_
+**Canlı demo:** [iiot-sensor-agi.streamlit.app](https://iiot-sensor-agi.streamlit.app/) (Streamlit Community Cloud)
 
 | Modül | Problem | Algoritmalar | Tasarım yaklaşımları |
 |---|---|---|---|
