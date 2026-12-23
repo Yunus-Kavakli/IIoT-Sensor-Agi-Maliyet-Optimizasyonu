@@ -1,0 +1,29 @@
+{
+  "python": "3.13.18",
+  "uygulama": "CPython",
+  "isletim_sistemi": "Linux 6.18.44-fc-v726",
+  "islemci": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cekirdek_sayisi": 2,
+  "tarih": "2026-11-23T15:37:21",
+  "seed": 2026,
+  "seyrek_kenar_carpani": 3,
+  "boyutlar": [
+    100,
+    1000,
+    5000,
+    10000,
+    50000
+  ],
+  "mod": "tam",
+  "deneyler": [
+    "siralama",
+    "mst_seyrek",
+    "mst_yogun",
+    "en_kisa_yol",
+    "odunlesim",
+    "tsp_kesin",
+    "tsp_kalite",
+    "tsp_buyuk"
+  ],
+  "toplam_sure_sn": 438.5
+}

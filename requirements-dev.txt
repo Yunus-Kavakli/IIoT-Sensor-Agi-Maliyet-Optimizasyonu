@@ -1,0 +1,4 @@
+# Geliştirme ve doğruluk testleri için (pip install -r requirements-dev.txt)
+-r requirements.txt
+pytest>=8.0
+networkx==3.6.1

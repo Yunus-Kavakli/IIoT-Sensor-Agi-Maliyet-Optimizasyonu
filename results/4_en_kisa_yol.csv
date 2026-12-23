@@ -1,0 +1,21 @@
+n,e,algoritma,sure_ms,bellek_kb,ayni_sonuc,topoloji,tur_sayisi
+100,300,Dijkstra,0.264,8.0,True,rastgele (E=3N),
+100,300,Bellman–Ford,0.135,5.3,True,rastgele (E=3N),6
+1000,3000,Dijkstra,4.632,76.9,True,rastgele (E=3N),
+1000,3000,Bellman–Ford,1.747,47.4,True,rastgele (E=3N),7
+5000,15000,Dijkstra,28.682,415.8,True,rastgele (E=3N),
+5000,15000,Bellman–Ford,11.84,234.9,True,rastgele (E=3N),9
+10000,30000,Dijkstra,82.614,838.5,True,rastgele (E=3N),
+10000,30000,Bellman–Ford,38.268,469.3,True,rastgele (E=3N),10
+50000,150000,Dijkstra,597.379,4218.7,True,rastgele (E=3N),
+50000,150000,Bellman–Ford,264.793,2344.3,True,rastgele (E=3N),11
+100,99,Dijkstra,0.058,7.8,True,konveyör hattı,
+100,99,Bellman–Ford,0.604,5.2,True,konveyör hattı,99
+500,499,Dijkstra,0.312,36.0,True,konveyör hattı,
+500,499,Bellman–Ford,16.667,24.0,True,konveyör hattı,499
+1000,999,Dijkstra,0.592,71.2,True,konveyör hattı,
+1000,999,Bellman–Ford,66.563,47.5,True,konveyör hattı,999
+2000,1999,Dijkstra,1.261,141.5,True,konveyör hattı,
+2000,1999,Bellman–Ford,266.86,94.4,True,konveyör hattı,1999
+5000,4999,Dijkstra,4.53,352.4,True,konveyör hattı,
+5000,4999,Bellman–Ford,1885.24,235.0,True,konveyör hattı,4999

@@ -1,0 +1,49 @@
+girdi,n,algoritma,sure_ms,bellek_kb
+rastgele,100,Merge Sort,0.062,1.8
+rastgele,100,Quick Sort,0.1,4.0
+rastgele,100,Heap Sort,0.086,1.0
+rastgele,100,Insertion Sort,0.217,1.0
+rastgele,100,Python sorted (referans),0.007,1.0
+rastgele,1000,Merge Sort,1.141,16.4
+rastgele,1000,Quick Sort,1.654,11.2
+rastgele,1000,Heap Sort,1.446,8.1
+rastgele,1000,Insertion Sort,18.31,8.1
+rastgele,1000,Python sorted (referans),0.149,11.9
+rastgele,5000,Merge Sort,7.214,79.0
+rastgele,5000,Quick Sort,10.686,42.4
+rastgele,5000,Heap Sort,9.467,39.4
+rastgele,5000,Insertion Sort,541.022,39.4
+rastgele,5000,Python sorted (referans),0.972,58.6
+rastgele,10000,Merge Sort,16.002,157.2
+rastgele,10000,Quick Sort,22.827,81.5
+rastgele,10000,Heap Sort,24.192,78.4
+rastgele,10000,Python sorted (referans),2.233,117.4
+rastgele,50000,Merge Sort,108.24,782.4
+rastgele,50000,Quick Sort,158.202,394.0
+rastgele,50000,Heap Sort,156.681,390.9
+rastgele,50000,Python sorted (referans),14.871,586.0
+sirali,100,Merge Sort,0.011,1.8
+sirali,100,Quick Sort,0.115,4.0
+sirali,100,Heap Sort,0.087,1.0
+sirali,100,Insertion Sort,0.007,1.0
+sirali,100,Python sorted (referans),0.002,1.0
+sirali,1000,Merge Sort,0.129,16.4
+sirali,1000,Quick Sort,1.513,11.2
+sirali,1000,Heap Sort,1.477,8.1
+sirali,1000,Insertion Sort,0.083,8.1
+sirali,1000,Python sorted (referans),0.013,8.0
+sirali,5000,Merge Sort,0.651,79.0
+sirali,5000,Quick Sort,10.021,42.4
+sirali,5000,Heap Sort,9.715,39.4
+sirali,5000,Insertion Sort,0.473,39.4
+sirali,5000,Python sorted (referans),0.068,39.2
+sirali,10000,Merge Sort,1.408,157.2
+sirali,10000,Quick Sort,22.584,81.5
+sirali,10000,Heap Sort,34.212,78.4
+sirali,10000,Insertion Sort,1.0,78.4
+sirali,10000,Python sorted (referans),0.155,78.3
+sirali,50000,Merge Sort,9.254,782.4
+sirali,50000,Quick Sort,161.911,394.0
+sirali,50000,Heap Sort,138.814,390.9
+sirali,50000,Insertion Sort,7.325,390.9
+sirali,50000,Python sorted (referans),1.51,390.8

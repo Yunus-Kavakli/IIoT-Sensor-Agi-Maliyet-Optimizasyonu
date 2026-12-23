@@ -1,0 +1,21 @@
+n,e,algoritma,sure_ms,bellek_kb,ayni_sonuc
+100,4950,Kruskal (Merge),7.144,78.3,True
+100,4950,Prim lazy,2.887,344.5,True
+100,4950,Prim eager,1.314,12.6,True
+100,4950,Prim yoğun O(V²),1.068,13.2,True
+250,31125,Kruskal (Merge),60.825,487.4,True
+250,31125,Prim lazy,23.815,2162.1,True
+250,31125,Prim eager,6.857,30.2,True
+250,31125,Prim yoğun O(V²),6.506,32.0,True
+500,124750,Kruskal (Merge),335.464,1950.5,True
+500,124750,Prim lazy,108.928,8743.1,True
+500,124750,Prim eager,25.152,59.6,True
+500,124750,Prim yoğun O(V²),30.997,76.9,True
+750,280875,Kruskal (Merge),899.422,4390.0,True
+750,280875,Prim lazy,253.293,19751.1,True
+750,280875,Prim eager,69.305,88.8,True
+750,280875,Prim yoğun O(V²),88.579,121.9,True
+1000,499500,Kruskal (Merge),1833.952,7806.1,True
+1000,499500,Prim lazy,479.083,35177.1,True
+1000,499500,Prim eager,124.749,118.8,True
+1000,499500,Prim yoğun O(V²),125.387,167.8,True
